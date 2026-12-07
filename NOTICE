@@ -1,0 +1,11 @@
+cdisc-definexml-trc-gate
+Copyright 2026 Serhii Kupriienko
+
+This product includes software developed by Serhii Kupriienko
+(https://github.com/skupriienko/cdisc-definexml-trc-gate).
+
+Core Define-XML 2.1 validation, OID cross-reference checks, Controlled Terminology
+checks, and FDA Technical Rejection Criteria (TRC) utilities are licensed under
+the Apache License, Version 2.0 (see LICENSE).
+Enterprise governance and multi-tenant commercial usage are governed by
+LICENSE-COMMERCIAL.md.
