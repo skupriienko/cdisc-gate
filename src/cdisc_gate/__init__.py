@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from cdisc_definexml_trc_gate.engine import (
+from cdisc_gate.engine import (
     DEF_V21_NAMESPACE,
     ODM_NAMESPACE,
     check_controlled_terminology,
@@ -14,15 +14,15 @@ from cdisc_definexml_trc_gate.engine import (
     summarize_define_xml,
     validate_define_xml,
 )
-from cdisc_definexml_trc_gate.license_guard import LicenseStatus, check_license
-from cdisc_definexml_trc_gate.models import (
+from cdisc_gate.license_guard import LicenseStatus, check_license
+from cdisc_gate.models import (
     Severity,
     StudySummary,
     ValidationFinding,
     ValidationReport,
 )
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 
 __all__ = [
     "DEF_V21_NAMESPACE",

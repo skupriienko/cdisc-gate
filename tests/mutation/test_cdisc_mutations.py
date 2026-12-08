@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from cdisc_definexml_trc_gate.engine import validate_define_xml
+from cdisc_gate.engine import validate_define_xml
 
 
 def test_mutation_broken_itemref_oid_detected(sample_define_xml: str) -> None:

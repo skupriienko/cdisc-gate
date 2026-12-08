@@ -1,4 +1,4 @@
-"""MCP 2026-07-28 stdio JSON-RPC 2.0 server for cdisc-definexml-trc-gate."""
+"""MCP 2026-07-28 stdio JSON-RPC 2.0 server for cdisc-gate."""
 
 from __future__ import annotations
 
@@ -6,8 +6,8 @@ import json
 import sys
 from typing import Any, TextIO
 
-from cdisc_definexml_trc_gate import __version__
-from cdisc_definexml_trc_gate.engine import (
+from cdisc_gate import __version__
+from cdisc_gate.engine import (
     _parse_xml_safe,
     parse_and_check_ct,
     parse_and_check_fda_trc,
@@ -15,7 +15,7 @@ from cdisc_definexml_trc_gate.engine import (
     summarize_define_xml,
     validate_define_xml,
 )
-from cdisc_definexml_trc_gate.license_guard import check_license
+from cdisc_gate.license_guard import check_license
 
 PROTOCOL_VERSION = "2026-07-28"
 MAX_MESSAGE_BYTES = 4 * 1024 * 1024  # 4 MiB guard
@@ -148,7 +148,7 @@ def handle_request(msg: dict[str, Any]) -> dict[str, Any] | None:
             {
                 "protocolVersion": PROTOCOL_VERSION,
                 "capabilities": {"tools": {"listChanged": False}},
-                "serverInfo": {"name": "cdisc-definexml-trc-gate", "version": __version__},
+                "serverInfo": {"name": "cdisc-gate", "version": __version__},
             },
         )
 
@@ -219,7 +219,7 @@ def serve_stdio(stdin: TextIO = sys.stdin, stdout: TextIO = sys.stdout) -> int:
 
 
 def main() -> int:
-    """Entry point for cdisc-definexml-trc-gate-mcp."""
+    """Entry point for cdisc-gate-mcp."""
     return serve_stdio()
 
 

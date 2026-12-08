@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from cdisc_definexml_trc_gate.engine import VALID_ODM_DATATYPES, validate_define_xml
+from cdisc_gate.engine import VALID_ODM_DATATYPES, validate_define_xml
 
 
 def test_property_all_valid_odm_datatypes_accepted(sample_define_xml: str) -> None:

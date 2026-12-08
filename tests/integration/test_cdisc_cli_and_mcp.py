@@ -8,8 +8,8 @@ from pathlib import Path
 
 import pytest
 
-from cdisc_definexml_trc_gate import cli
-from cdisc_definexml_trc_gate.mcp_server import PROTOCOL_VERSION, serve_stdio
+from cdisc_gate import cli
+from cdisc_gate.mcp_server import PROTOCOL_VERSION, serve_stdio
 
 
 def test_cli_all_subcommands(

@@ -3,9 +3,9 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "cdisc-definexml-trc-gate"
-version = "1.0.0"
-description = "Zero-dependency FDA/PMDA CDISC Define-XML 2.1, SDTM/ADaM Study-Data OID Cross-Reference, Controlled Terminology, and FDA Technical Rejection Criteria (TRC) Gate"
+name = "cdisc-gate"
+version = "1.0.1"
+description = "Stop FDA eCTD Technical Rejection Criteria (TRC) refusals before submission. Validates CDISC Define-XML 2.1, SDTM/ADaM OID cross-references, and Controlled Terminology offline."
 readme = "README.md"
 authors = [
   { name = "Serhii Kupriienko", email = "61395455+skupriienko@users.noreply.github.com" }
@@ -43,19 +43,19 @@ classifiers = [
 dependencies = []
 
 [project.scripts]
-cdisc-definexml-trc-gate = "cdisc_definexml_trc_gate.cli:main"
-cdisc-definexml-trc-gate-mcp = "cdisc_definexml_trc_gate.mcp_server:main"
+cdisc-gate = "cdisc_gate.cli:main"
+cdisc-gate-mcp = "cdisc_gate.mcp_server:main"
 
 [project.urls]
-Homepage = "https://github.com/skupriienko/cdisc-definexml-trc-gate"
-Repository = "https://github.com/skupriienko/cdisc-definexml-trc-gate.git"
-Issues = "https://github.com/skupriienko/cdisc-definexml-trc-gate/issues"
+Homepage = "https://github.com/skupriienko/cdisc-gate"
+Repository = "https://github.com/skupriienko/cdisc-gate.git"
+Issues = "https://github.com/skupriienko/cdisc-gate/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
 
 [tool.setuptools.package-data]
-cdisc_definexml_trc_gate = ["py.typed"]
+cdisc_gate = ["py.typed"]
 
 [tool.pytest.ini_options]
 minversion = "8.0"
@@ -78,3 +78,7 @@ python_version = "3.11"
 strict = true
 warn_unused_configs = true
 disallow_untyped_defs = true
+
+[tool.mutmut]
+paths_to_mutate = ["src/cdisc_gate"]
+tests_dir = ["tests"]

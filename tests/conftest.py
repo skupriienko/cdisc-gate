@@ -1,4 +1,4 @@
-"""Shared fixtures for cdisc-definexml-trc-gate test suite."""
+"""Shared fixtures for cdisc-gate test suite."""
 
 from __future__ import annotations
 

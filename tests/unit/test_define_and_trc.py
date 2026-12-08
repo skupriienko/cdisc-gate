@@ -4,8 +4,8 @@ from __future__ import annotations
 
 import pytest
 
-from cdisc_definexml_trc_gate.engine import validate_define_xml
-from cdisc_definexml_trc_gate.license_guard import check_license
+from cdisc_gate.engine import validate_define_xml
+from cdisc_gate.license_guard import check_license
 
 
 def test_valid_define_xml_passes(sample_define_xml: str) -> None:

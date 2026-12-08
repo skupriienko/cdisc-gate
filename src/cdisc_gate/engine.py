@@ -5,7 +5,7 @@ from __future__ import annotations
 import re
 import xml.etree.ElementTree as ET
 
-from cdisc_definexml_trc_gate.models import Severity, StudySummary, ValidationFinding, ValidationReport
+from cdisc_gate.models import Severity, StudySummary, ValidationFinding, ValidationReport
 
 ODM_NAMESPACE = "http://www.cdisc.org/ns/odm/v1.3"
 DEF_V21_NAMESPACE = "http://www.cdisc.org/ns/def/v2.1"

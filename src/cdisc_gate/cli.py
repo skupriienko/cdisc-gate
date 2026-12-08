@@ -1,4 +1,4 @@
-"""Command-line interface for cdisc-definexml-trc-gate."""
+"""Command-line interface for cdisc-gate."""
 
 from __future__ import annotations
 
@@ -7,8 +7,8 @@ import json
 import sys
 from pathlib import Path
 
-from cdisc_definexml_trc_gate import __version__
-from cdisc_definexml_trc_gate.engine import (
+from cdisc_gate import __version__
+from cdisc_gate.engine import (
     _parse_xml_safe,
     parse_and_check_ct,
     parse_and_check_fda_trc,
@@ -16,12 +16,12 @@ from cdisc_definexml_trc_gate.engine import (
     summarize_define_xml,
     validate_define_xml,
 )
-from cdisc_definexml_trc_gate.models import ValidationReport
+from cdisc_gate.models import ValidationReport
 
 
 def _build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        prog="cdisc-definexml-trc-gate",
+        prog="cdisc-gate",
         description="FDA/PMDA CDISC Define-XML 2.1, OID Cross-Reference, CT, and FDA TRC Gate",
     )
     parser.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
@@ -58,7 +58,7 @@ def _emit_report(report: ValidationReport, *, as_json: bool, label: str) -> int:
 
 
 def main(argv: list[str] | None = None) -> int:
-    """Entry point for cdisc-definexml-trc-gate CLI."""
+    """Entry point for cdisc-gate CLI."""
     parser = _build_parser()
     args = parser.parse_args(argv)
 
@@ -67,7 +67,7 @@ def main(argv: list[str] | None = None) -> int:
         if args.as_json:
             print(json.dumps(payload))
         else:
-            print(f"cdisc-definexml-trc-gate {__version__} OK (Define-XML 2.1)")
+            print(f"cdisc-gate {__version__} OK (Define-XML 2.1)")
         return 0
 
     xml_path: Path = args.xml_path

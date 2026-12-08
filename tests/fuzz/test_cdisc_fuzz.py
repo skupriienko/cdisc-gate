@@ -5,8 +5,8 @@ from __future__ import annotations
 import io
 import json
 
-from cdisc_definexml_trc_gate.engine import validate_define_xml
-from cdisc_definexml_trc_gate.mcp_server import MAX_MESSAGE_BYTES, serve_stdio
+from cdisc_gate.engine import validate_define_xml
+from cdisc_gate.mcp_server import MAX_MESSAGE_BYTES, serve_stdio
 
 
 def test_fuzz_malformed_xml_never_crashes() -> None:
