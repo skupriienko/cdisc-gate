@@ -104,7 +104,7 @@ def _parse_xml_safe(xml_bytes: bytes) -> tuple[ET.Element | None, list[Validatio
         return None, findings
 
     try:
-        root = ET.fromstring(xml_bytes)  # noqa: S314
+        root = ET.fromstring(xml_bytes)  # noqa: S314  # nosec B314
     except ET.ParseError as exc:
         findings.append(
             ValidationFinding(
