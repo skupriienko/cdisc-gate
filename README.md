@@ -49,13 +49,13 @@ See [docs/spec.md](docs/spec.md), [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), 
 
 ## Competitive Comparison Matrix
 
-| Dimension | `cdisc-org/cdisc-rules-engine` (CORE) | EPAM `sdtm_validator` | `cdisc-gate` |
-| :--- | :--- | :--- | :--- |
-| Primary Focus | Full YAML conformance engine | SDTM validator UI | Fast offline Define-XML 2.1 & TRC gate |
-| Runtime Dependencies | Python + YAML rule stack | External deps | Zero (Python stdlib) |
-| Stdio MCP Server | No | No | Yes (`cdisc-gate-mcp`) |
-| **5. Onboarding** | Minutes (local) | Weeks–months | Weeks–months |
-| **6. Offline Privacy** | 100% local | Cloud upload | Cloud upload |
+| Dimension | `cdisc-gate` | `cdisc-rules-engine` (CORE) | `Pinnacle 21` | `EPAM sdtm_validator` |
+| :--- | :---: | :---: | :---: | :---: |
+| Primary Focus | Offline Define-XML 2.1 & FDA TRC gate | Full YAML conformance engine | Enterprise regulatory suite | SDTM validator UI |
+| Runtime Dependencies | Zero (Python stdlib) | Python + YAML rule stack | Desktop / Cloud | External deps |
+| Stdio MCP Server | Yes (`cdisc-gate-mcp`) | No | No | No |
+| Onboarding Time | Minutes (local) | Hours (API setup) | Weeks–months | Hours |
+| Offline Privacy | 100% local | API for rules/CT | Local / Cloud | Local |
 ## When NOT to Use
 
 - **Not an eCTD Gateway Submitter:** Validates Define-XML 2.1 and TRC rules locally; it does not transmit packages to FDA ESG or PMDA.
